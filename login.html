@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login & Register</title>
+    <script src="/static/script.js" defer></script>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 50px; background-color: grey; }
+        .container { max-width: 350px; margin: auto; text-align: center; }
+        input, button { width: 100%; margin: 6px 0; padding: 10px; border-radius: 5px; border: 1px solid #340606; }
+        #status { margin-top: 10px; font-weight: bold; }
+        .hidden { display: none; }
+        .choice-btn { background: #007BFF; color: white; border: none; cursor: pointer; }
+        .choice-btn:hover { background: #0056b3; }
+        .submit-btn { background: #28a745; color: white; border: none; cursor: pointer; }
+        .submit-btn:hover { background: #1e7e34; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Welcome! 👋</h2>
+        <p>Please choose an option:</p>
+
+        <!-- Choice Buttons -->
+        <button class="choice-btn" onclick="showLogin()">Login</button>
+        <button class="choice-btn" onclick="showRegister()">Register</button>
+
+        <!-- Login Form -->
+        <div id="login-form" class="hidden">
+            <h3>Login</h3>
+            <input type="text" id="login-username" placeholder="Username" required>
+            <input type="password" id="login-password" placeholder="Password" required>
+            <button class="submit-btn" onclick="login()">Login</button>
+        </div>
+
+        <!-- Register Form -->
+        <div id="register-form" class="hidden">
+            <h3>Register</h3>
+            <input type="text" id="register-fullname" placeholder="Full Name" required>
+            <input type="text" id="register-username" placeholder="Username" required>
+            <input type="password" id="register-password" placeholder="Password" required>
+            <button class="submit-btn" onclick="register()">Register</button>
+        </div>
+
+        <p id="status"></p>
+    </div>
+</body>
+</html>
+
